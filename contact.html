@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+
+<body>
+    <header class="bg-[#74C69D] text-white">
+        <div class="container mx-auto">
+
+            <div class="max-w-[1440px] mx-auto flex justify-between items-center py-4 px-6">
+                <img src="./images/1.svg" alt="logo" class="h-10">
+
+                <nav class="hidden md:flex gap-6 font-semibold">
+                    <a href="./porfolio.html" class="hover:text-gray-200">Home</a>
+                    <a href="./index.html" class="hover:text-gray-200">Portfolio</a>
+                    <a href="./servese.html" class="hover:text-gray-200">Services</a>
+                    <a href="#" class="hover:text-gray-200">Contact</a>
+                </nav>
+
+                <button id="menu-btn" class="md:hidden p-2 focus:outline-none">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24"
+                        stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+                    </svg>
+                </button>
+            </div>
+
+            <div id="mobile-menu" class="hidden md:hidden flex-col gap-4 px-6 pb-6 font-semibold bg-[#74C69D]">
+                <a href="./porfolio.html" class="hover:text-gray-200">Home</a>
+                <a href="./index.html" class="hover:text-gray-200">Portfolio</a>
+                <a href="./servese.html" class="hover:text-gray-200">Services</a>
+                <a href="#" class="hover:text-gray-200">Contact</a>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section>
+            <h1 class="mt-2 text-4xl font-extrabold text-gray-900 text-center ">Contact Us</h1>
+            <p class="mt-4 text-gray-600 text-center">Lorem ipsum, dolor sit amet consectetur <br>
+                adipisicing elit.</p>
+            <div class="flex justify-center items-center gap-[90px]">
+                <div class=" text-center ite">
+
+
+                    <form action="#" method="POST" class="mt-8 max-w-lg mx-auto">
+                        <div class="mb-4">
+                            <label for="name" class="block text-left text-gray-700 font-semibold mb-2">Name</label>
+                            <input type="text" id="name" name="name" required
+                                class="w-[575px] px-2 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#74C69D]">
+                        </div>
+                        <div class="mb-4">
+                            <label for="email" class="block text-left text-gray-700 font-semibold mb-2">Email</label>
+                            <input type="email" id="email" name="email" required
+                                class="w-[575px] px-2 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#74C69D]">
+                        </div>
+                        <div class="mb-4">
+                            <label for="message"
+                                class="block text-left text-gray-700 font-semibold mb-2">Message</label>
+                            <textarea id="message" name="message" rows="5" required
+                                class="w-[575px] px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#74C69D]"></textarea>
+                        </div>
+                        <button type="submit"
+                            class="w-[575px] bg-[#212529] text-white font-semibold px-6 py-3 rounded-lg hover:bg-[#52b788] transition duration-300">Submit</button>
+                    </form>
+
+                </div>
+                <div>
+                    <img src="./images/karta.png" alt="">
+                </div>
+        </section>
+    </main>
+    <footer class="mt-[135px] pt-[40px] pb-[40px] bg-[#74C69D] flex justify-around gap-[500px]">
+        <div class="flex gap-[20px]">
+            <img src="./images/f.svg" alt="">
+            <img src="./images/100.svg" alt="">
+            <img src="./images/200.svg" alt="">
+            <img src="./images/300.svg" alt="">
+            <img src="./images/400.svg" alt="">
+            <img src="./images/500.svg" alt="">
+            <img src="./images/600.svg" alt="">
+        </div>
+        <p class="text-white">© Start, 2022. All rights reserved.</p>
+    </footer>
+
+
+
+
+
+
+    <script>
+        const menuBtn = document.getElementById("menu-btn");
+        const mobileMenu = document.getElementById("mobile-menu");
+
+        menuBtn.addEventListener("click", () => {
+            mobileMenu.classList.toggle("hidden");
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+
+<body>
+  <header class="bg-[#74C69D] text-white">
+    <div class="container mx-auto">
+
+      <!-- Navbar -->
+      <div class="max-w-[1440px] mx-auto flex justify-between items-center py-4 px-6">
+        <img src="./images/1.svg" alt="logo" class="h-10">
+
+        <!-- Desktop nav -->
+        <nav class="hidden md:flex gap-6 font-semibold">
+          <a href="./porfolio.html" class="hover:text-gray-200">Home</a>
+          <a href="./index.html" class="hover:text-gray-200">Portfolio</a>
+          <a href="./servese.html" class="hover:text-gray-200">Services</a>
+          <a href="./contact.html" class="hover:text-gray-200">Contact</a>
+        </nav>
+
+        <button id="menu-btn" class="md:hidden p-2 focus:outline-none">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+            stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+
+      <div id="mobile-menu" class="hidden md:hidden flex-col gap-4 px-6 pb-6 font-semibold bg-[#74C69D]">
+        <a href="./porfolio.html" class="hover:text-gray-200">Home</a>
+        <a href="./index.html" class="hover:text-gray-200">Portfolio</a>
+        <a href="#" class="hover:text-gray-200">Services</a>
+        <a href="./contact.html" class="hover:text-gray-200">Contact</a>
+      </div>
+
+      <!-- Hero -->
+      <div class="max-w-[1440px] mx-auto flex flex-col-reverse md:flex-row items-center gap-8 px-6 md:px-12 lg:gap-20">
+
+        <!-- Left text -->
+        <div class="pt-10 md:pt-20 md:w-1/2 text-center md:text-left">
+          <p class="font-bold text-[14px] md:text-[16px] tracking-[3px] md:tracking-[5px] uppercase">
+            WELCOME
+          </p>
+          <p class="mt-4 font-bold text-[22px] md:text-[28px] leading-snug">
+            Lorem ipsum dolor sit amet <br class="hidden md:block"> consectetur
+          </p>
+          <p class="mt-4 text-[14px] md:text-[15px] text-gray-100 leading-relaxed">
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit. <br class="hidden md:block">
+            Suscipit nemo hic quos, ab, dolor aperiam nobis cum est eos error ipsum, <br class="hidden md:block">
+            voluptate culpa nesciunt delectus iste?
+          </p>
+          <button
+            class="mb-[83px] mt-6 px-6 py-3 rounded-md bg-white text-black font-medium text-[18px] hover:bg-gray-100 transition">
+            Explore
+          </button>
+        </div>
+
+        <!-- Right image -->
+        <div class="md:w-1/2 mb-10  flex justify-center">
+          <img src="./images/Group.png" alt="illustration" class="w-[80%] md:w-full max-w-md">
+        </div>
+      </div>
+
+    </div>
+  </header>
+  <main>
+    <section>
+      <div class="container mx-auto">
+        <p class="pt-[60px] text-[#74C69D] font-bold text-[16px] leading-[125%] tracking-[5px] text-center uppercase;">
+          partners</p>
+        <p class="pt-[16px] pb-[16px] font-bold text-[40px] leading-[125%] tracking-[0px] text-center">Lorem Ipsum Dolor
+        </p>
+        <p class="pb-[55px] font-normal text-[20px] leading-[125%] tracking-[0px] text-center">Lorem ipsum, dolor sit
+          amet consectetur <br>
+          adipisicing elit.</p>
+      </div>
+      <div class="flex justify-around pb-[55px]">
+        <img src="./images/11.svg" alt="">
+        <img src="./images/22.svg" alt="">
+        <img src="./images/33.svg" alt="">
+        <img src="./images/44.svg" alt="">
+        <img src="./images/55.svg" alt="">
+      </div>
+      <div class="flex justify-center pb-[73px]">
+        <button
+          class="bg-[#212529] text-[white] w-[170px] h-[48px] rounded-[5px]; font-normal text-[20px] leading-[125%] tracking-[0px] text-center">Learn
+          More</button>
+      </div>
+    </section>
+    <section class="mb-[74px]">
+      <div class="container mx-auto">
+        <div class="flex justify-around items-center">
+          <img src="./images/111.svg" alt="">
+          <div>
+            <p class="w-[170] font-bold text-[40px] leading-[125%] tracking-[0px]">Lorem ipsum dolor sit <br> amet
+              consectetur </p>
+            <p class="w-[170] font-normal text-[15px] leading-[125%] tracking-[0px] pt-[16px] pb-[16px]">Lorem ipsum,
+              dolor sit amet consectetur adipisicing elit. <br> Suscipit nemo hic quos, ab, dolor aperiam
+              nobis cum est eos <br> error ipsum, voluptate culpa nesciunt delectus iste?</p>
+            <button
+              class="bg-[#212529] text-[white] w-[170px] h-[48px] rounded-[5px]; font-normal text-[20px] leading-[125%] tracking-[0px] text-center">Learn
+              More</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="mb-[74px]">
+      <div class="container mx-auto">
+        <div class="flex justify-around items-center">
+          <div>
+            <p class="w-[170] font-bold text-[40px] leading-[125%] tracking-[0px]">Lorem ipsum dolor sit <br> amet
+              consectetur </p>
+            <p class="w-[170] font-normal text-[15px] leading-[125%] tracking-[0px] pt-[16px] pb-[16px]">Lorem ipsum,
+              dolor sit amet consectetur adipisicing elit. <br> Suscipit nemo hic quos, ab, dolor aperiam
+              nobis cum est eos <br> error ipsum, voluptate culpa nesciunt delectus iste?</p>
+            <button
+              class="bg-[#212529] text-[white] w-[170px] h-[48px] rounded-[5px]; font-normal text-[20px] leading-[125%] tracking-[0px] text-center">Learn
+              More</button>
+          </div>
+          <img src="./images/222.svg" alt="">
+
+        </div>
+      </div>
+    </section>
+    <section class="container mx-auto">
+      <div>
+        <p class="w-[170] font-bold text-[16px] leading-[125%] tracking-[5px] text-center uppercase text-[#74C69D]">TEAM
+        </p>
+        <p class="pt-[16px] pb-[16px] font-bold text-[40px] leading-[125%] tracking-[0px] text-center">Our Talents</p>
+        <p class="pb-[45px] font-normal text-[20px] leading-[125%] tracking-[0px] text-center">Lorem ipsum, dolor sit
+          amet consectetur <br>
+          Suscipit nemo hic quos, ab,</p>
+        <div class="flex justify-around">
+          <div class="w-[278px] h-[299px]  shadow-[3px_4px_12px_1px_#00000040] rounded-[5px]">
+            <div class="flex justify-center mb-[19px] mt-[20px]">
+              <img src="./images/10.svg" alt="">
+            </div>
+            <p class="font-bold text-[24px] leading-[125%] tracking-[0px] pl-[40px]">Peg Legge</p>
+            <p class=" font-normal text-[15px] leading-[125%] tracking-[0px] pl-[40px] pt-[17px]">CEO</p>
+          </div>
+          <div class="w-[278px] h-[299px]  shadow-[3px_4px_12px_1px_#00000040] rounded-[5px]">
+            <div class="flex justify-center mb-[19px] mt-[20px]">
+              <img src="./images/20.svg" alt="">
+            </div>
+            <p class="font-bold text-[24px] leading-[125%] tracking-[0px] pl-[40px]">Richard Guerra</p>
+            <p class=" font-normal text-[15px] leading-[125%] tracking-[0px] pl-[40px] pt-[17px]">CTO</p>
+          </div>
+          <div class="w-[278px] h-[299px]  shadow-[3px_4px_12px_1px_#00000040] rounded-[5px]">
+            <div class="flex justify-center mb-[19px] mt-[20px]">
+              <img src="./images/30.svg" alt="">
+            </div>
+            <p class="font-bold text-[24px] leading-[125%] tracking-[0px] pl-[40px]">Alexandra Stolz</p>
+            <p class=" font-normal text-[15px] leading-[125%] tracking-[0px] pl-[40px] pt-[17px]">DESIGNER</p>
+          </div>
+          <div class="w-[278px] h-[299px]  shadow-[3px_4px_12px_1px_#00000040] rounded-[5px]">
+            <div class="flex justify-center mb-[19px] mt-[20px]">
+              <img src="./images/40.svg" alt="">
+            </div>
+            <p class="font-bold text-[24px] leading-[125%] tracking-[0px] pl-[40px]">Janet Bray</p>
+            <p class=" font-normal text-[15px] leading-[125%] tracking-[0px] pl-[40px] pt-[17px]">DEVELOPER</p>
+          </div>
+        </div>
+        <div class="flex justify-center pt-[45px] pb-[54px]">
+          <button
+            class="rounded-[5px] bg-[#212529] text-[white] w-[170px] h-[48px] rounded-[5px]; font-normal text-[20px] leading-[125%] tracking-[0px] text-center">View Team</button>
+        </div>
+      </div>
+
+    </section>
+  </main>
+  <footer class="pt-[50px] pb-[50px] bg-[#74C69D] flex justify-around gap-[500px]">
+    <div class="flex gap-[20px]">
+      <img src="./images/f.svg" alt="">
+      <img src="./images/100.svg" alt="">
+      <img src="./images/200.svg" alt="">
+      <img src="./images/300.svg" alt="">
+      <img src="./images/400.svg" alt="">
+      <img src="./images/500.svg" alt="">
+      <img src="./images/600.svg" alt="">
+    </div>
+    <p class="text-white">© Start, 2022. All rights reserved.</p>
+  </footer>
+
+  <script src="./script.js"></script>
+  
+</body>
+
+</html>

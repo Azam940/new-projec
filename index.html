@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-white text-gray-800">
+
+  <!-- Header -->
+  <header class="bg-[#74C69D] text-white">
+    <div class="container mx-auto">
+
+      <!-- Navbar -->
+      <div class="max-w-[1440px] mx-auto flex justify-between items-center py-4 px-6">
+        <img src="./images/1.svg" alt="logo" class="h-10">
+
+        <!-- Desktop nav -->
+        <nav class="hidden md:flex gap-6 font-semibold">
+          <a href="./porfolio.html" class="hover:text-gray-200">Home</a>
+          <a href="./index.html" class="hover:text-gray-200">Portfolio</a>
+          <a href="./servese.html" class="hover:text-gray-200">Services</a>
+          <a href="./contact.html" class="hover:text-gray-200">Contact</a>
+        </nav>
+
+        <button id="menu-btn" class="md:hidden p-2 focus:outline-none">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+            stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+
+      <div id="mobile-menu" class="hidden md:hidden flex-col gap-4 px-6 pb-6 font-semibold bg-[#74C69D]">
+        <a href="./porfolio.html" class="hover:text-gray-200">Home</a>
+        <a href="./index.html" class="hover:text-gray-200">Portfolio</a>
+        <a href="./servese.html" class="hover:text-gray-200">Services</a>
+        <a href="./contact.html" class="hover:text-gray-200">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Portfolio Section -->
+  <section class="max-w-[1440px] mx-auto px-8 py-16 text-center">
+    <h2 class="text-2xl font-bold uppercase tracking-wide text-[#74C69D]">Works</h2>
+    <h1 class="mt-2 text-4xl font-extrabold text-gray-900">Portfolio</h1>
+    <p class="mt-4 text-gray-600">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+
+    <!-- Grid -->
+    <div class="grid grid-cols-2 gap-[55px]">
+      <div>
+        <img src="./images/dscdscd 1.svg" alt="">
+      </div>
+      <div>
+        <img src="./images/Frame 42.svg" alt="">
+      </div>
+      <div>
+        <img src="./images/3.svg" alt="">
+      </div>
+      <div>
+        <img src="./images/4.svg" alt="">
+      </div>
+      <div>
+        <img src="./images/5.svg" alt="">
+      </div>
+      <div>
+        <img src="./images/6.svg" alt="">
+      </div>
+      <div>
+        <img src="./images/7.svg" alt="">
+      </div>
+      <div>
+        <img src="./images/8.svg" alt="">
+      </div>
+    </div>
+
+    <!-- Button -->
+    <div class="mt-12">
+      <a href="#more" class="px-6 py-3 bg-black text-white rounded-lg font-semibold hover:bg-gray-800 transition">
+        Learn More
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-green-500 text-white mt-16">
+    <div class="max-w-[1440px] mx-auto px-8 py-6 flex flex-col items-center gap-4">
+      <div class="flex gap-4">
+        <a href="#"><img src="https://via.placeholder.com/20" alt="fb"></a>
+        <a href="#"><img src="https://via.placeholder.com/20" alt="tw"></a>
+        <a href="#"><img src="https://via.placeholder.com/20" alt="in"></a>
+        <a href="#"><img src="https://via.placeholder.com/20" alt="yt"></a>
+      </div>
+      <p class="text-sm">&copy; Start, 2025. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
